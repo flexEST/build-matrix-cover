@@ -1,0 +1,16 @@
+{
+  "axes": {
+    "os": ["ubuntu", "macos", "windows"],
+    "runtime": ["node20", "node22"],
+    "browser": ["chromium", "webkit"],
+    "database": ["sqlite", "postgres"]
+  },
+  "exclude": [
+    {"os": "windows", "browser": "webkit"},
+    {"os": "macos", "database": "postgres"},
+    {"os": "ubuntu", "runtime": "node20", "database": "postgres"}
+  ],
+  "mandatory": [
+    {"os": "ubuntu", "runtime": "node22", "browser": "chromium", "database": "postgres"}
+  ]
+}
